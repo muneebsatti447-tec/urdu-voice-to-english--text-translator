@@ -4,6 +4,9 @@ A fast, lightweight, and modern web application that converts **Urdu speech into
 
 No API key, user account, or model download required!
 
+Demo Vedio: https://github.com/user-attachments/assets/be5d0466-3139-4c51-a109-79daf315904e
+
+
 ## ✨ Features
 
 - 🎤 **Voice Recording:** Record Urdu speech directly using your microphone.
